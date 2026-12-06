@@ -270,3 +270,7 @@ Avalon task is merged from [AvalonBench](https://github.com/jonathanmli/Avalon-L
   journal = {arXiv preprint arXiv: 2308.03688}
 }
 ```
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
